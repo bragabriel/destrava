@@ -4,23 +4,33 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
 export default defineConfig({
+  server: {
+    host: true, // expõe na rede local pra testar no celular
+  },
   plugins: [
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      includeAssets: ['icon.svg', 'apple-touch-icon.png'],
       manifest: {
         name: 'Destrava',
         short_name: 'Destrava',
         description: 'Vira a carta, solta o papo.',
-        theme_color: '#E07A3F',
-        background_color: '#0F0F0F',
+        lang: 'pt-BR',
+        theme_color: '#1B1314',
+        background_color: '#1B1314',
         display: 'standalone',
         orientation: 'portrait',
         start_url: '/',
-        icons: [],
+        icons: [
+          { src: 'pwa-192x192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'pwa-512x512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'maskable-512x512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,ico,png,svg}'],
+        // Inclui as fontes embutidas (woff2) no precache: o app abre offline no bar.
+        globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2}'],
       },
     }),
   ],
