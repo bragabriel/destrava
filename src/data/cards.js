@@ -32,6 +32,7 @@ export const CARDS = [
   c('A13', 'aconchego', 1, 'Qual série ou desenho de infância você ainda assistiria hoje sem vergonha?'),
   c('A14', 'aconchego', 2, 'Quem é a pessoa que, só de mandar mensagem, já muda seu dia?'),
   c('A15', 'aconchego', 1, 'Qual é a tradição boba da sua família que você faz questão de manter?'),
+  c('A16', 'aconchego', 1, 'Qual pequena coisa do dia a dia te deixa feliz de um jeito exagerado?'),
 
   // Viagens & Lugares
   c('V1', 'viagens', 1, 'Passagem só de ida pra amanhã: pra onde você iria?', { especial: 'vira' }),
@@ -63,6 +64,7 @@ export const CARDS = [
   c('S12', 'sonhos', 1, 'Que curso ou aula você faria só por curiosidade, sem nenhuma utilidade prática?'),
   c('S13', 'sonhos', 1, 'Se pudesse trocar de profissão por uma semana, qual escolheria?'),
   c('S14', 'sonhos', 1, 'Se você pudesse aprender um idioma da noite pro dia, qual escolheria?'),
+  c('S15', 'sonhos', 1, 'Se você pudesse dominar qualquer assunto do mundo em uma noite, qual seria?'),
 
   // Gostos & Manias
   c('G1', 'gostos', 1, 'Qual mania sua as pessoas acham estranha?'),
@@ -88,6 +90,9 @@ export const CARDS = [
   c('G21', 'gostos', 1, 'Qual foi a mentira mais boba que você já contou só pra não dar satisfação?'),
   c('G22', 'gostos', 1, 'Se você tivesse que escolher um tema pra festa do seu próximo aniversário, qual seria?'),
   c('G23', 'gostos', 1, 'Que trend ou meme te fez rir sozinho(a) até hoje?'),
+  c('G24', 'gostos', 1, 'O que você faz quando ninguém tá olhando que te deixaria um pouco envergonhado(a)?'),
+  c('G25', 'gostos', 1, 'O que você ama fazer, mas é muito ruim nisso?'),
+  c('G26', 'gostos', 1, 'Qual é a sua teoria da conspiração favorita, mesmo sem acreditar nela?'),
 
   // Profundo
   c('P1', 'profundo', 1, 'Qual medo bobo você ainda não superou?'),
@@ -106,6 +111,11 @@ export const CARDS = [
   c('P14', 'profundo', 2, 'Qual hábito seu você sabe que devia mudar, mas ainda não conseguiu?'),
   c('P15', 'profundo', 2, 'Que tipo de elogio você tem dificuldade de aceitar?'),
   c('P16', 'profundo', 2, 'Qual foi a crítica mais dura que te fizeram e que, no fundo, tinha razão?'),
+  c('P17', 'profundo', 2, 'Qual é a sua opinião mais polêmica, daquelas que você só fala depois de confiar na pessoa?'),
+  c('P18', 'profundo', 1, 'Qual foi a decisão mais impulsiva que acabou dando certo?'),
+  c('P19', 'profundo', 2, 'O que você gostaria que as pessoas soubessem sobre você?'),
+  c('P20', 'profundo', 2, 'Se você pudesse refazer um dia da sua vida, seria pra mudar alguma coisa ou só pra viver de novo?'),
+  c('P21', 'profundo', 2, 'Que pergunta você queria que as pessoas te fizessem mais?'),
 
   // Faísca (+16) — só entra se ativado manualmente
   c('F1', 'faisca', 1, 'O que numa pessoa chama sua atenção logo de cara?'),
